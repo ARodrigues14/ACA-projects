@@ -1,0 +1,57 @@
+modelo, loss, optimizer, metodo, macro avg, weighted avg
+mlp, cross entropy, Adam, Oversampling, 0.19, 0.51
+mlp, cross entropy, RMSProp, Oversampling, 0.16, 0.57
+mlp, multi margin, Adam, Oversampling, 0.14, 0.55
+mlp, multi margin, RMSProp, Oversampling, 0.14, 0.55
+cnn, cross entropy, Adam, Oversampling, 0.51, 0.73
+cnn, cross entropy, RMSProp, Oversampling, 0.55, 0.72
+cnn, multi margin, Adam, Oversampling, 0.53, 0.74
+cnn, multi margin, RMSProp, Oversampling, 0.44, 0.73
+mlp, cross entropy, Adam, Weights, 0.01, 0.01
+mlp, cross entropy, RMSProp, Weights, 0.20, 0.52
+mlp, multi margin, Adam, Weights, 0.20, 0.54
+mlp, multi margin, RMSProp, Weights, 0.18, 0.56
+cnn, cross entropy, Adam, Weights, 0.50, 0.73
+cnn, cross entropy, RMSProp, Weights, 0.50, 0.72
+cnn, multi margin, Adam, Weights, 0.47, 0.72
+cnn, multi margin, RMSProp, Weights, 0.48, 0.69
+mlp, cross entropy, Adam, Oversampling \& Undersampling, 0.18, 0.55
+mlp, cross entropy, RMSProp, Oversampling \& Undersampling, 0.17, 0.56
+mlp, multi margin, Adam, Oversampling \& Undersampling, 0.15, 0.56
+mlp, multi margin, RMSProp, Oversampling \& Undersampling, 0.18, 0.57
+cnn, cross entropy, Adam, Oversampling \& Undersampling, 0.54, 0.73
+cnn, cross entropy, RMSProp, Oversampling \& Undersampling, 0.50, 0.71
+cnn, multi margin, Adam, Oversampling \& Undersampling, 0.53, 0.68
+cnn, multi margin, RMSProp, Oversampling \& Undersampling, 0.50, 0.70
+mlp, cross entropy, Adam, Data Augmentation \& Weights, 0.11, 0.54 
+mlp, cross entropy, RMSProp, Data Augmentation \& Weights, 0.01, 0.01
+mlp, multi margin, Adam, Data Augmentation \& Weights, 0.03, 0.02
+mlp, multi margin, RMSProp, Data Augmentation \& Weights, 0.18, 0.57
+cnn, cross entropy, Adam, Data Augmentation \& Weights, 0.49, 0.70
+cnn, cross entropy, RMSProp, Data Augmentation \& Weights, 0.49 , 0.69
+cnn, multi margin, Adam, Data Augmentation \& Weights, 0.46, 0.68
+cnn, multi margin, RMSProp, Data Augmentation \& Weights, 0.48, 0.68
+mlp, cross entropy, Adam, Batch Normalization \& Oversampling \& Weights, 0.50, 0.69
+mlp, cross entropy, RMSProp, Batch Normalization \& Oversampling \& Weights, 0.47, 0.68
+mlp, multi margin, Adam, Batch Normalization \& Oversampling \& Weights, 0.49, 0.68
+mlp, multi margin, RMSProp, Batch Normalization \& Oversampling \& Weights, 0.46, 0.66
+cnn, cross entropy, Adam, Batch Normalization \& Oversampling \& Weights, 0.50, 0.71
+cnn, cross entropy, RMSProp, Batch Normalization \& Oversampling \& Weights, 0.52, 0.74
+cnn, multi margin, Adam, Batch Normalization \& Oversampling \& Weights, 0.52, 0.73
+cnn, multi margin, RMSProp, Batch Normalization \& Oversampling \& Weights, 0.49, 0.71
+mlp, cross entropy, Adam, Batch Normalization \& Weights, 0.47, 0.70
+mlp, cross entropy, RMSProp, Batch Normalization \& Weights, 0.49, 0.70
+mlp, multi margin, Adam, Batch Normalization \& Weights, 0.50, 0.71
+mlp, multi margin, RMSProp, Batch Normalization \& Weights, 0.47, 0.69
+cnn, cross entropy, Adam, Batch Normalization \& Weights, 0.48, 0.70
+cnn, cross entropy, RMSProp, Batch Normalization \& Weights, 0.49, 0.70
+cnn, multi margin, Adam, Batch Normalization \& Weights, 0.49, 0.72
+cnn, multi margin, RMSProp, Batch Normalization \& Weights, 0.43, 0.66
+mlp, cross entropy, Adam, Batch Normalization \& Oversampling \& Undersampling, 0.48, 0.72
+mlp, cross entropy, RMSProp, Batch Normalization \& Oversampling \& Undersampling, 0.46, 0.71
+mlp, multi margin, Adam, Batch Normalization \& Oversampling \& Undersampling, 0.48, 0.72
+mlp, multi margin, RMSProp, Batch Normalization \& Oversampling \& Undersampling, 0.46, 0.72
+cnn, cross entropy, Adam, Batch Normalization \& Oversampling \& Undersampling, 0.46, 0.71
+cnn, cross entropy, RMSProp, Batch Normalization \& Oversampling \& Undersampling, 0.45, 0.69
+cnn, multi margin, Adam, Batch Normalization \& Oversampling \& Undersampling, 0.50, 0.71
+cnn, multi margin, RMSProp, Batch Normalization \& Oversampling \& Undersampling, 0.46, 0.70

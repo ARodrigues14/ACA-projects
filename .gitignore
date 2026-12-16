@@ -1,0 +1,22 @@
+# OS / archive junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Duplicates and scratch files
+Projeto1/TP1.zip
+Projeto2/ajshaih.ipynb
+
+# Assignment statements (course staff's material, not ours to republish)
+Projeto1/TP1/TP1_Enunciado.pdf
+Projeto2/TP2.pdf
+
+# Data and model weights
+*.npz
+*.pth
+*.pt
